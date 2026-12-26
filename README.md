@@ -2,7 +2,7 @@
 
 コーヒー抽出ログを記録するためのFastAPI学習用APIです。
 
-`coffee-log-cli` の次に、FastAPI・Pydantic・SQLite による CRUD API の基礎を学ぶため、AIの解説を受けながら本人が実装した学習用リポジトリです。主成果物であるWebアプリ [Your Drip](https://github.com/minamoto2000/coffee-log-web) の前段階にあたります。
+`coffee-log-cli` の次に、FastAPI・Pydantic・SQLite による CRUD API の基礎を学ぶため、AIの解説を受けながら本人が実装した学習用リポジトリです。主成果物であるWebアプリ [Your Drip](https://github.com/minamoto2000/your_drip) の前段階にあたります。
 
 ## 現在できること
 
@@ -81,4 +81,4 @@ http://127.0.0.1:8000/docs
 
 ## 位置づけと後続リポジトリでの改善
 
-本リポジトリは、単一ファイル（`main.py`）の学習用実装として凍結しています。入力検証の厳密化・責務分離・トランザクション・自動テストは、後続の [coffee-log-web](https://github.com/minamoto2000/coffee-log-web)（Your Drip）側で設計・整備しています。
+本リポジトリは、単一ファイル（`main.py`）の学習用実装として凍結しています。入力検証の厳密化・責務分離・トランザクション・自動テストは、後続の [your_drip](https://github.com/minamoto2000/your_drip)（Your Drip）側で設計・整備しています。
