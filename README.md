@@ -2,6 +2,8 @@
 
 コーヒー抽出ログを記録するためのFastAPI学習用APIです。
 
+`coffee-log-cli` の次に、FastAPI・Pydantic・SQLite による CRUD API の基礎を学ぶため、AIの解説を受けながら本人が実装した学習用リポジトリです。主成果物であるWebアプリ [Your Drip](https://github.com/minamoto2000/coffee-log-web) の前段階にあたります。
+
 ## 現在できること
 
 - FastAPIでAPIを起動できる
@@ -23,15 +25,43 @@
 
 ## 起動方法
 
-```bash
-./.venv/Scripts/python.exe -m uvicorn main:app
-```
+Python 3.10 以上と Git が必要です。
 
-開発中に自動リロードを使う場合は、仮想環境を監視対象から外して起動します。
+1. リポジトリを取得します。
 
-```bash
-./.venv/Scripts/python.exe -m uvicorn main:app --reload --reload-exclude ".venv/*"
-```
+   ```bash
+   git clone https://github.com/minamoto2000/coffee-log-api.git
+   cd coffee-log-api
+   ```
+
+2. 仮想環境を作成します。`python` コマンドがない環境では `python3 -m venv .venv` を実行します。
+
+   ```bash
+   python -m venv .venv
+   ```
+
+3. 仮想環境を有効化します。
+
+   macOS / Linux:
+
+   ```bash
+   source .venv/bin/activate
+   ```
+
+   Windows PowerShell:
+
+   ```powershell
+   .\.venv\Scripts\Activate.ps1
+   ```
+
+4. 依存パッケージを入れて起動します。
+
+   ```bash
+   pip install -r requirements.txt
+   uvicorn main:app --reload
+   ```
+
+起動時に、リポジトリ直下へ SQLite のデータベースファイル `coffee_logs.db`（Git管理外）が自動作成されます。
 
 起動後、Swagger UIでAPIを確認できます。
 
@@ -49,9 +79,6 @@ http://127.0.0.1:8000/docs
 | PUT | /logs/{log_id} | 指定したログの overall_score を更新 |
 | DELETE | /logs/{log_id} | 指定したログを削除 |
 
-## 今後の追加候補
+## 位置づけと後続リポジトリでの改善
 
-- 入力項目の追加
-- エラーハンドリングの整理
-- テストの追加
-- ファイル分割
+本リポジトリは、単一ファイル（`main.py`）の学習用実装として凍結しています。入力検証の厳密化・責務分離・トランザクション・自動テストは、後続の [coffee-log-web](https://github.com/minamoto2000/coffee-log-web)（Your Drip）側で設計・整備しています。
