@@ -1,8 +1,8 @@
-# Coffee Log API
+# Your Drip API
 
 コーヒー抽出ログを記録するためのFastAPI学習用APIです。
 
-`coffee-log-cli` の次に、FastAPI・Pydantic・SQLite による CRUD API の基礎を学ぶため、AIの解説を受けながら本人が実装した学習用リポジトリです。主成果物であるWebアプリ [Your Drip](https://github.com/minamoto2000/your_drip) の前段階にあたります。
+`your_drip_cli` の次に、FastAPI・Pydantic・SQLite による CRUD API の基礎を学ぶため、AIの解説を受けながら本人が実装した学習用リポジトリです。主成果物であるWebアプリ [Your Drip](https://github.com/minamoto2000/your_drip) の前段階にあたります。
 
 ## 現在できること
 
@@ -30,8 +30,8 @@ Python 3.10 以上と Git が必要です。
 1. リポジトリを取得します。
 
    ```bash
-   git clone https://github.com/minamoto2000/coffee-log-api.git
-   cd coffee-log-api
+   git clone https://github.com/minamoto2000/your_drip_api.git
+   cd your_drip_api
    ```
 
 2. 仮想環境を作成します。`python` コマンドがない環境では `python3 -m venv .venv` を実行します。
